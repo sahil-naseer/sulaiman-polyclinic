@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Sulaiman Polyclinic">
+  <defs>
+    <linearGradient id="spBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3B8C" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="spGreen" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="186" fill="#FFFFFF" stroke="url(#spBlue)" stroke-width="20" />
+  <!-- Medical Cross -->
+  <rect x="172" y="88" width="56" height="190" rx="14" fill="url(#spBlue)" />
+  <rect x="105" y="155" width="190" height="56" rx="14" fill="url(#spBlue)" />
+  <!-- Botanical Care Leaf cradling the lower right -->
+  <path d="M126 294 C174 336 266 322 312 246 C262 244 216 264 180 288 C210 264 252 246 296 244 C244 220 166 238 126 294 Z" fill="url(#spGreen)" />
+  <path d="M98 258 C126 286 164 294 198 286 C168 270 134 260 98 258 Z" fill="#10B981" opacity="0.85" />
+</svg>

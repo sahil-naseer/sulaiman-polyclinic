@@ -1,0 +1,18 @@
+# Cloudflare Pages + Functions configuration for Sulaiman Polyclinic
+name = "sulaiman-polyclinic"
+pages_build_output_dir = "out"
+compatibility_date = "2026-11-01"
+
+# OPD appointment register, live doctor overrides, and private lab PDF blobs.
+# Create with: npx wrangler kv namespace create EP_KV
+[[kv_namespaces]]
+binding = "EP_KV"
+id = "REPLACE_WITH_YOUR_CLOUDFLARE_KV_NAMESPACE_ID"
+
+# Clinic records: staff, patients, appointments mirror, lab reports, notifications, audit log.
+# Create with: npx wrangler d1 create sulaiman-polyclinic-records
+# MUST stay named EP_SQL (do not bind as EP_DB).
+[[d1_databases]]
+binding = "EP_SQL"
+database_name = "sulaiman-polyclinic-records"
+database_id = "REPLACE_WITH_YOUR_CLOUDFLARE_D1_DATABASE_ID"
