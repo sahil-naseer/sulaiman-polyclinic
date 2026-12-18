@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset=".github/readme/header-light.svg" />
+  <img src=".github/readme/header-light.svg" width="100%" alt="Sulaiman Polyclinic: Specialists, services and pharmacy, Nawabazar, Srinagar." />
+</picture>
+
 <p align="center">
   <img src="public/photos/storefront-modern.jpg" width="100%" alt="Sulaiman Polyclinic — Chemists &amp; Druggists, Nawabazar, Srinagar" />
 </p>
